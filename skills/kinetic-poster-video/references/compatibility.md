@@ -21,15 +21,20 @@ agent that implements the standard can use it unchanged.
   required toolsets). Other agents ignore unknown frontmatter fields,
   so these are safe to keep in the shared file.
 
-## Install paths by agent
+## Install
 
-| Agent | Install |
-| --- | --- |
-| Claude Code | Copy the folder to `~/.claude/skills/kinetic-poster-video/` (personal) or `.claude/skills/` inside a project. Invoke with `/kinetic-poster-video` or let it trigger from the description. |
-| Hermes | Copy the folder to `~/.hermes/skills/kinetic-poster-video/`, or `hermes skills install <identifier>` when published to a hub or repo the CLI can resolve. Available as `/kinetic-poster-video` in chat. |
-| Codex and other agentskills.io agents | Copy the folder to the agent's skills directory (commonly `~/.codex/skills/` or `.agents/skills/` in a project). |
-| skills CLI (vercel-labs/skills) | `npx skills add <owner>/<repo>` from the published repository. |
-| Any other LLM agent | Give the agent the folder path and tell it to read `SKILL.md` and follow it. The workflow needs only file access, a terminal, Node 20+ and ffmpeg on the host. |
+Claude Code, Codex, Cursor and other Agent Skills compatible agents:
+
+```bash
+npx skills add IlmanNafi11/kinetic-video-skills
+```
+
+Hermes:
+
+```bash
+hermes skills tap add IlmanNafi11/kinetic-video-skills
+hermes skills install IlmanNafi11/kinetic-video-skills/skills/kinetic-poster-video
+```
 
 ## Portability rules
 

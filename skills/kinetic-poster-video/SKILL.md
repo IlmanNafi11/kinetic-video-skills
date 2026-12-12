@@ -1,6 +1,6 @@
 ---
 name: kinetic-poster-video
-description: Makes short vertical "kinetic poster" videos with Remotion: photorealistic hero imagery composited with code-drawn diagrams and typography, rendered to MP4. One surprising fact per scene, giant condensed typography, a dark technical HUD frame, one accent colour for data and one for mechanism, hard cuts every ~1.5 seconds, no voice-over needed. Works for any theme: animals, history, science, academic explainers, products, sports, true crime. Use for "make a video like this reference", "kinetic typography short", "fact video for TikTok/Reels/Shorts", "motion poster video", or turning 4-7 facts about any subject into a 8-15 second vertical video.
+description: "Makes short vertical \"kinetic poster\" videos with Remotion: photorealistic hero imagery composited with code-drawn diagrams and typography, rendered to MP4. One surprising fact per scene, giant condensed typography, a dark technical HUD frame, one accent colour for data and one for mechanism, hard cuts every ~1.5 seconds, no voice-over needed. Works for any theme: animals, history, science, academic explainers, products, sports, true crime. Use for \"make a video like this reference\", \"kinetic typography short\", \"fact video for TikTok/Reels/Shorts\", \"motion poster video\", or turning 4-7 facts about any subject into a 8-15 second vertical video."
 version: 3.3.0
 license: MIT
 metadata:
